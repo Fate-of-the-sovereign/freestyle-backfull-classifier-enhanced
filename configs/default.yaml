@@ -1,0 +1,42 @@
+project:
+  name: freestyle-backfull-classifier
+  element_code: bFFF
+  element_name: Back Full-Full-Full
+  athlete: Drebenkov Igor
+
+data:
+  root: data/dataset
+  labels_csv: data/dataset/labels.csv
+  split_csv: artifacts/splits.csv
+  image_column: path
+  label_column: label
+  classes:
+    - approach
+    - takeoff
+    - full_1
+    - full_2
+    - full_3
+    - landing
+    - other
+
+model:
+  task: image-classification
+  checkpoint: google/vit-base-patch16-224
+  image_size: 224
+  num_labels: 7
+
+training:
+  output_dir: runs
+  seed: 42
+  epochs: 5
+  batch_size: 8
+  learning_rate: 0.00005
+  weight_decay: 0.01
+  eval_strategy: epoch
+  save_strategy: epoch
+  metric_for_best_model: f1_macro
+  fp16: false
+
+inference:
+  top_k: 3
+  video_sample_fps: 8

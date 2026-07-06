@@ -1,0 +1,38 @@
+project:
+  name: freestyle-backfull-classifier-smoke
+  element_code: bFFF
+  element_name: Back Full-Full-Full
+  athlete: Drebenkov Igor
+
+data:
+  root: data/smoke
+  labels_csv: data/smoke/labels.csv
+  split_csv: artifacts/smoke/splits.csv
+  image_column: path
+  label_column: label
+  classes:
+    - approach
+    - takeoff
+    - full_1
+    - full_2
+    - full_3
+    - landing
+    - other
+
+model:
+  task: image-classification
+  checkpoint: google/vit-base-patch16-224
+  image_size: 224
+  num_labels: 7
+
+training:
+  output_dir: runs/smoke
+  seed: 42
+  epochs: 1
+  batch_size: 2
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  eval_strategy: epoch
+  save_strategy: epoch
+  metric_for_best_model: f1_macro
+  fp16: false

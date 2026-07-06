@@ -1,0 +1,11 @@
+{
+  "image": "examples/sample_frame_full_2.jpg",
+  "predicted_label": "full_2",
+  "score": 0.91,
+  "top_k": [
+    {"label": "full_2", "score": 0.91},
+    {"label": "full_1", "score": 0.05},
+    {"label": "full_3", "score": 0.04}
+  ],
+  "report_type": "format_example"
+}

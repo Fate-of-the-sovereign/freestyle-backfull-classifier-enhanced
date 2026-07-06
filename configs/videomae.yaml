@@ -1,0 +1,32 @@
+project:
+  name: freestyle-backfull-videomae
+  element_code: bFFF
+  element_name: Back Full-Full-Full
+
+data:
+  root: data/clips
+  manifest_csv: data/clips/clips.csv
+  label_column: label
+  video_column: video_path
+  classes:
+    - approach
+    - takeoff
+    - full_1
+    - full_2
+    - full_3
+    - landing
+    - other
+
+model:
+  task: video-classification
+  checkpoint: MCG-NJU/videomae-base
+  num_frames: 16
+  sampling_rate: 4
+  image_size: 224
+
+training:
+  output_dir: runs/videomae
+  seed: 42
+  epochs: 3
+  batch_size: 2
+  learning_rate: 0.00005
