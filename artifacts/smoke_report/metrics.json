@@ -1,0 +1,19 @@
+{
+  "report_type": "smoke_demo",
+  "benchmark_eligible": false,
+  "note": "Synthetic smoke report. Do not use as real model quality.",
+  "num_samples": 84,
+  "class_counts": {
+    "approach": 12,
+    "takeoff": 12,
+    "full_1": 12,
+    "full_2": 12,
+    "full_3": 12,
+    "landing": 12,
+    "other": 12
+  },
+  "accuracy": 0.9047619047619048,
+  "precision_macro": 0.9055111555111555,
+  "recall_macro": 0.9047619047619048,
+  "f1_macro": 0.9046997929606625
+}

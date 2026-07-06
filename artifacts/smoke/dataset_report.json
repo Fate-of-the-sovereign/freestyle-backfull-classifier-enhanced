@@ -1,0 +1,40 @@
+{
+  "root": "data/smoke",
+  "labels": "data/smoke/labels.csv",
+  "total_frames": 84,
+  "num_classes": 7,
+  "class_distribution": {
+    "approach": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "takeoff": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "full_1": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "full_2": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "full_3": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "landing": {
+      "count": 12,
+      "share": 0.1429
+    },
+    "other": {
+      "count": 12,
+      "share": 0.1429
+    }
+  },
+  "video_counts": {
+    "synthetic_smoke": 84
+  },
+  "class_imbalance_ratio": 1.0
+}

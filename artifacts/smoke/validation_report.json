@@ -1,0 +1,18 @@
+{
+  "root": "data/smoke",
+  "labels": "data/smoke/labels.csv",
+  "total_rows": 84,
+  "class_counts": {
+    "approach": 12,
+    "takeoff": 12,
+    "full_1": 12,
+    "full_2": 12,
+    "full_3": 12,
+    "landing": 12,
+    "other": 12
+  },
+  "duplicates": [],
+  "missing_classes": [],
+  "errors": [],
+  "ok": true
+}

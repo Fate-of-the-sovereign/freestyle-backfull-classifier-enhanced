@@ -1,0 +1,8 @@
+true/pred,approach,takeoff,full_1,full_2,full_3,landing,other
+approach,10,2,0,0,0,0,0
+takeoff,0,11,1,0,0,0,0
+full_1,0,0,11,1,0,0,0
+full_2,0,0,0,11,1,0,0
+full_3,0,0,0,0,11,1,0
+landing,0,0,0,0,0,11,1
+other,1,0,0,0,0,0,11
